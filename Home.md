@@ -6,12 +6,12 @@ The concept is simple - manufacture a droid soldier, and insert them into a Droi
 
 When the squad is large enough (currently 5 by default) the squad will begin moving to attack the nearest biter nest (within 5k tiles) or other enemy force's units/buildings.
 
-Basic overview of gameplay:
+Basic overview of gameplay:    
 https://youtu.be/NOHvpOUGzwU
 
 
 Visit some of the other wiki pages to learn more about the mod and it's content.
 
-Some other pages are: 
+Some other pages are:     
 [Basic Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)   
 [Droid Assembling Machine](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)
