@@ -1,10 +1,10 @@
 #Basic Battle Droid
 
 Undeployed item - placable by player or inserted into Droid Assembler for spawning
-![Undeployed droid](http://imgur.com/yJaQvzg)
+![Undeployed droid](http://i.imgur.com/yJaQvzg.png)
 
 Deployed item - only exists for a short time before being consumed to spawn a droid near the assembler
-![Deployed Droid](http://imgur.com/2NtqvEn)
+![Deployed Droid](http://i.imgur.com/2NtqvEn.png)
 
 The basic Battle Droid is the first and only currently available droid soldier you can manufacture and deploy (as of v0.1.3). The droid uses a red tinted player character sprite, with a sub-machinegun as their weapon. 
 
