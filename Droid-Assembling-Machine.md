@@ -1,5 +1,5 @@
 #Droid Assembling Machine   
-![](http://i.imgur.com/kd60b1F.png)
+![](http://i.imgur.com/kd60b1F.png)     
 The Droid Assembling Machine is used to automate the robot army deployment process. The current appearance is a standard looking blue Assembling Machine 2 with the Pipes always showing on the sprite. The rotation of the building will matter in future versions, but for now droids only spawn on the _RIGHT HAND SIDE_ of the building, about 5 tiles away in a random location +-2 tiles to avoid stacking robots onto the same location. 
 
 
