@@ -13,5 +13,5 @@ https://youtu.be/NOHvpOUGzwU
 Visit some of the other wiki pages to learn more about the mod and it's content.
 
 Some other pages are: 
-[Basic Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)
+[Basic Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)   
 [Droid Assembling Machine](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)
