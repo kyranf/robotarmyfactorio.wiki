@@ -4,7 +4,7 @@ The Droid Assembling Machine is used to automate the robot army deployment proce
 
 
 ##What it spawns
-The only unit it can spawn currenly (v0.1.3) is the basic Battle Droid [GitHub](https://github.com/kyranf/robotarmyfactorio/wiki/Basic-Battle-Droid) 
+The only unit it can spawn currenly (v0.1.3) is the basic [Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Basic-Battle-Droid) 
 
 ##Recipe
 The recipe to create this building is exactly the same as an Assembling Machine 2. 
