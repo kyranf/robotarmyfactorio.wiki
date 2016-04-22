@@ -16,7 +16,7 @@ These droids can be manufactured only in an Assembling Machine 2 or better, due 
 ##How to deploy
 Droids are deployed by building a Droid Assembling Machine (Droid Assembler (https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine) ) and inserting the Battle Droid (Undeployed) item into it as the only item in the recipe currently (this may change, I intend to add Lubricant and maybe and advanced circuit or two as the final touch to spawn the bot). The output will be a "Battle Droid (Deployed)" which will cause a Battle Droid to spawn nearby the Droid Assembler. To be precise, it will spawn the unit to the right hand side of the Droid Assembler currently (v0.1.3) but that is subject to change and will be based on the build's rotation. 
 
-#Stats
+##Stats
 Their basic stats are: 
 * Health = 65
 * Movement Speed = 0.11 (player is 0.15 by comparison)
@@ -29,6 +29,16 @@ Their basic stats are:
 * SMG damage per shot = 6 (36 DPS)
 * SMG damage type = Physical
 
-##Hints
+Droids also slowly regenerate health. 
+
+##Hints & Tips
+* If you shoot a droid, it will turn on you and try to kill you!
+
+* Your construction bots can and will repair (using repair packs) any nearby Droid soldiers that are damaged. This includes player's personal roboport and construction bots and supply of repair packs.
+
+* If a squad of droids is looking depleted, you can manually place the "Battle Droid (Undeployed)" item yourself to spawn more droids, and if you place them close enough they will join that squad. 
+
+* Droids will shoot trees or obstacles that get in the way of their pathing, just like a bitter will damage random buildings if they get between them and their targets. 
+
 
 
