@@ -13,5 +13,5 @@ Basic overview of gameplay:
 Visit some of the other wiki pages to learn more about the mod and it's content.
 
 Some other pages are:     
-[Basic Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Basic-Droid)   
+[Basic Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Basic-Battle-Droid)   
 [Droid Assembling Machine](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)
