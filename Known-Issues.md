@@ -6,3 +6,9 @@ If you get the following message:
 
 ###Workaround:  
 You may attempt to place a droid down first, and then try to use the Droid Assemblers to place them for you.
+
+
+##Robot Army items not showing up in logistics networks for selection
+
+##Droid Assemblers placed by Construction Bots do not operate correctly
+This is a bug caused by me not using the on_robot_built_entity event callback, sorry! This will be fixed.
