@@ -8,17 +8,17 @@ Information related to the Dev Branch such as documentation/explanations of majo
 ## What's new in the current Dev Branch? (compared to last stable release)  
 
 In-progress Changes from 0.1.3 to 0.1.4:
--updated to Factorio Standard Library 0.3.0 (https://github.com/Afforess/Factorio-Stdlib/releases/tag/0.3.0)
--fixed logistics menus not showing the Battle Droid (Undeployed) item
--added Terminator droid
--added Rocket droid
--terminators and rocket droids can join squads
--added terminator dual laser sprite
--balance changes for basic battle droid (now called Droid SMG) - added explosion resistance to help against friendly fire rocket droids
--Droid Assemblers now spawn all types of droids
--Droid Assemblers now spawn based on their facing. 
--Droid SMG damage increased slightly.
--added Clockwork Riflebot, an early-game slow firing medium-long range bot. 
--Terminator ammo category changed to combat-robot-laser to take advantage of robot damage upgrade tree
--Clockwork rifle bot and SMG bot use the player's gun damage and shooting speed upgrades ammo category (not changed, just noted)
--massive performance improvements, fixed droids "dancing"
+- updated to Factorio Standard Library 0.3.0 (https://github.com/Afforess/Factorio-Stdlib/releases/tag/0.3.0)  
+- fixed logistics menus not showing the Battle Droid (Undeployed) item  
+- added Terminator droid  
+- added Rocket droid   
+- terminators and rocket droids can join squads  
+- added terminator dual laser sprite  
+- balance changes for basic battle droid (now called Droid SMG) - added explosion resistance to help against friendly fire rocket droids  
+- Droid Assemblers now spawn all types of droids  
+- Droid Assemblers now spawn based on their facing.   
+- Droid SMG damage increased slightly.  
+- added Clockwork Riflebot, an early-game slow firing medium-long range bot.   
+- Terminator ammo category changed to combat-robot-laser to take advantage of robot damage upgrade tree.  
+- Clockwork rifle bot and SMG bot use the player's gun damage and shooting speed upgrades ammo category (not changed, just noted).  
+- massive performance improvements, fixed droids "dancing".  
