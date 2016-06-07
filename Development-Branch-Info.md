@@ -59,7 +59,7 @@ In small groups placed around your base (assuming min squad size to hunt is set 
 ### Droid Assembler can now spawn in all 4 directions  
 The droid assembler can now spawn droids in whatever direction the building is facing (the pipes arrows show the facing). The spawn pattern and behaviour of the units has been adjusted a bit so they shouldn't overlap or get stuck, though it could still happen.   
 
-The droid assembler can select all 4 types of bots.
+The droid assembler can select all 4 types of bots recipes, and spawn them.
 
 
 
