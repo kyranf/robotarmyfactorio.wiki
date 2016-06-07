@@ -22,3 +22,32 @@ In-progress Changes from 0.1.3 to 0.1.4:
 - Terminator ammo category changed to combat-robot-laser to take advantage of robot damage upgrade tree.  
 - Clockwork rifle bot and SMG bot use the player's gun damage and shooting speed upgrades ammo category (not changed, just noted).  
 - massive performance improvements, fixed droids "dancing".  
+
+
+
+## Dev Branch New Features Info
+### New bots
+**Terminator**
+The terminator is a late-game droid capable of serious damage. These guys sprint around with augmented legs and sport dual shoulder-mounted lasers. They can handle any biter except for behemoths, when you had better get all the combat robot damage upgrades done and have at least 20 terminators before taking on a large nest!
+
+Terminators take 10 seconds to produce at the droid assembler, so large barracks-cluster should be set-up to deploy them all at once. Otherwise you can release a slow chain of them and they will eventually meet up at the area of most resistance and fight together. 
+
+The damage of the Terminator increases with combat robot damage research.
+![Terminators in action](http://images.akamai.steamusercontent.com/ugc/263834439532555404/A22F9EB489800A2041AD8039A03E40D90705A370/)
+
+
+**Rocket Bot**
+The rocket bot is intended to support SMG and riflebots in mid-game combat against large biters/spitters and large worms. The rocket bot has a long range, slow firing, small-radius, and high damage rocket attack. The rocket bot can cause friendly fire, so do not build too many of them. It is advised to make mixed squads of SMG/Rifle and rocket bots, for protection of the rocket bots but also because they work well together. Rocket bots may be executed by friendly droids who take rocket splash damage, so watch the fun unravel! 
+
+![Rocket Bot in action](http://images.akamai.steamusercontent.com/ugc/263834439533620522/B80DF815A32D106117FDF695E558142D15000A1C/)
+
+
+
+
+
+
+
+
+
+
+
