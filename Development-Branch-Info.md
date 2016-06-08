@@ -62,5 +62,8 @@ The droid assembler can now spawn droids in whatever direction the building is f
 The droid assembler can select all 4 types of bots recipes, and spawn them.
 
 
-
+### Squads reveal map chunks they occupy
+As squads adventure into the darkness to fight the biter hordes, they reveal the area they are in so that the players who are on the same force as them can keep track of their progress and see how they are going by examining the map.  
+See image below, showing a chain of squads of 5-6 droids going out into unexplored area, and their area is revealed, while my player marker is down in the base where the barracks are spawning more reinforcements. 
+![Squads reveal chunks](http://images.akamai.steamusercontent.com/ugc/257082843856064807/1FE8C81F27FF3C7F601DDB888CE16DCD04AF33CC/)
 
