@@ -4,7 +4,9 @@ This is a Factorio Mod based around the need of many players to have a way to wa
 
 The concept is simple - manufacture a droid soldier, and insert them into a Droid Assembler where they are produced (spawned nearby). The newly created robotic soldier will join a nearby squad if one exists, or it will start it's own squad and wait until more robots join.
 
-When the squad is large enough (currently 5 by default) the squad will begin moving to attack the nearest biter nest (within 5k tiles) or other enemy force's units/buildings.
+When the squad is large enough (currently 5 by default, change it in config.lua) the squad will begin moving to attack the nearest biter nest (within 2.5k tiles) or other enemy force's units/buildings.
+
+Please visit the [How it Works](https://github.com/kyranf/robotarmyfactorio/wiki/How-it-Works-(Tutorial)) page for an overview of what you can do with the mod and how it works. 
 
 Basic overview of gameplay:    
 [Youtube: How to make an army](https://youtu.be/NOHvpOUGzwU)      
@@ -13,5 +15,8 @@ Basic overview of gameplay:
 Visit some of the other wiki pages to learn more about the mod and it's content.
 
 Some other pages are:     
-[Basic Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Basic-Battle-Droid)   
 [Droid Assembling Machine](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)
+[Droid Activity Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module)
+[Features otherwise not mentioned](https://github.com/kyranf/robotarmyfactorio/wiki/Features)
+[Known Issues](https://github.com/kyranf/robotarmyfactorio/wiki/Known-Issues)
+[Available Droids](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)
