@@ -2,7 +2,7 @@
 
 This is a Factorio Mod based around the need of many players to have a way to wage glorious automated war on the biters - or other players if playing a PvP mod/scenario. 
 
-The concept is simple - manufacture a droid soldier, and insert them into a Droid Assembler where they are produced (spawned nearby). The newly created robotic soldier will join a nearby squad if one exists, or it will start it's own squad and wait until more robots join.
+The concept is simple - manufacture  droid soldiers, and insert them into a Droid Assembler where they are produced (spawned nearby). The newly created soldier will join a nearby squad if one exists, or it will start its own squad and wait until more robots join.
 
 When the squad is large enough (currently 5 by default, change it in config.lua) the squad will begin moving to attack the nearest biter nest (within 2.5k tiles) or other enemy force's units/buildings.
 
