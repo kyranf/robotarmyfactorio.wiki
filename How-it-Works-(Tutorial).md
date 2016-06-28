@@ -31,6 +31,6 @@ A combinator that outputs how many droids are alive, See [Droid-Activity-Module]
 
 * Your construction bots can and will repair (using repair packs) any nearby Droid soldiers that are damaged. This includes player's personal roboport and construction bots and supply of repair packs.
 
-* If a squad of droids is looking depleted, you can manually place the "Battle Droid (Undeployed)" item yourself to spawn more droids, and if you place them close enough they will join that squad. 
+* If a squad of droids is looking depleted, you can manually place the droid items yourself to spawn more droids, and if you place them close enough they will join that squad. 
 
 * Droids will shoot trees or obstacles that get in the way of their pathing, just like a bitter will damage random buildings if they get between them and their targets. 
