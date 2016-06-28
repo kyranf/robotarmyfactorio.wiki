@@ -1,13 +1,13 @@
 #Droid Assembling Machine   
 ![](http://i.imgur.com/kd60b1F.png)     
-The Droid Assembling Machine is used to automate the robot army deployment process. The current appearance is a standard looking blue Assembling Machine 2 with the Pipes always showing on the sprite. The rotation of the building will matter in future versions, but for now droids only spawn on the _RIGHT HAND SIDE_ of the building, about 5 tiles away in a random location +-2 tiles to avoid stacking robots onto the same location. 
+The Droid Assembling Machine is used to automate the robot army deployment process. The current appearance is a standard looking blue Assembling Machine 2 with the pipes always showing on the sprite. The rotation of the building determines where the droids spawn - they will spawn about 5 tiles away from where the arrows are facing, in a ~3x3 tile area. 
 
 
 ##What it spawns
-The only unit it can spawn currenly (v0.1.3) is the basic [Battle Droid](https://github.com/kyranf/robotarmyfactorio/wiki/Basic-Battle-Droid) 
+The droid assembler allows for automated deployment of all of the currently available droids. [See here for the droids you can spawn](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)
 
 ##Recipe
-The recipe to create this building is exactly the same as an Assembling Machine 2. 
+The recipe to create this building is basically the same as an Assembling Machine 2, but with slightly increased costs because this one is doing something more specialized (that's my excuse anyway). 
 
 ##Hints
 I suggest you place these about 1 assembler's distance apart in vertical lines (due to the right hand side spawning behaviour) so there is enough room to spawn the bots and not get a traffic jam. A reasonable "barracks" design might be 4 or 5 Droid Assemblers getting fed by multiple droid-producing assembling machines or by belt-fed supply. 
