@@ -1,8 +1,8 @@
 ##How to Make Droids  
-#Research Required  
+###Research Required  
 The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The SMG and Rocket droids need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator.
 
-#Assemblers only 
+###Assemblers only 
 Droids only be manufactured in an Assembling Machine 2 or higher, due to the 3-4+ ingredients in the recipe. They are in the Military tab. 
 
 ##How to deploy
