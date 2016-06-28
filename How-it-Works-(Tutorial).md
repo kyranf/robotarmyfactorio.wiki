@@ -33,4 +33,8 @@ A combinator that outputs how many droids are alive, See [Droid-Activity-Module]
 
 * If a squad of droids is looking depleted, you can manually place the droid items yourself to spawn more droids, and if you place them close enough they will join that squad. 
 
+* Ship droids out to far-away bases and build a few Droid Assemblers - squads spawned out there are more likely to go and attack biters nearer to that area, and may intercept/delay biter swarms to help defend your outposts.
+
+* This mod allows you to win a battle of attrition - any new biter bases spawned in the "no mans land" will be targeted first and help squash their ability to grow back after all your hard effort in the battlefield. 
+
 * Droids will shoot trees or obstacles that get in the way of their pathing, just like a bitter will damage random buildings if they get between them and their targets. 
