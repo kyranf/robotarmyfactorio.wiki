@@ -17,5 +17,11 @@ force.recipes["droid-rifle-deploy"].enabled=true
 
 
 
+**Droids spawned by assemblers eventually fail to join squads - making their own, or disbanding and wandering**
+It has been reported (and reproduced) that if a droid assembler is slowly deploying droids (like manufacturing a clockwork bot and directly inserting into a droid assembler) then eventually the squad joining mechanic seems to break, and they begin to form their own squad rather than joining the one right next to them. Another issue possibly related to this breakdown is droids disbanding from squads and just wandering around idle.
+
+The best work-around I can come up with at the moment until I patch this behaviour is try to deploy droids in batches, or at least deploy them much faster than a single assembling machine can produce a clockwork riflebot. If you deploy large amounts of bots they are more likely to join up properly. Fixing ones that are wandering or in singular squads in the depolyment area is simple - pick them up and re-deploy either by hand or in the droid assembler again. 
+
+
 ###Will be updated as reports of bugs come in from forum/mod portal. 
 
