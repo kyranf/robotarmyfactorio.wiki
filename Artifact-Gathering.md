@@ -4,3 +4,8 @@ A new feature in 0.1.42 is the ability for your squads to gather artifacts while
 ![](http://images.akamai.steamusercontent.com/ugc/258211665257230913/16A5B9AA1A05A8FDE8F070414E94DE25B6BAA2FC/)
 
 Seen in the image above is the new "Army loot chest" which is where the collected alien artifacts will appear (instantly). The chest is the chest-like object with the three alien artifact icons on the front - to make it obvious :)
+
+**ONLY ONE LOOT CHEST PER FORCE IS ALLOWED**  
+For now, at least, only one loot chest per team is allowed. If you try to build more than one, it will disappear and give an error message printed to the player's screen.
+
+If the chest gets full, it will fail to put the artifacts in it, and will send a message to all players on the force telling them that the loot chest is full. It will waste artifacts if you let this happen, so make sure you are always pulling the artifacts out of the loot chest into some buffered storage so this never happens. 
