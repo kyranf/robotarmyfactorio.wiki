@@ -5,4 +5,9 @@ See image below, showing a chain of squads of 5-6 droids going out into unexplor
 ![Squads reveal chunks](http://images.akamai.steamusercontent.com/ugc/257082843856064807/1FE8C81F27FF3C7F601DDB888CE16DCD04AF33CC/)
 
 
+### Artifact Gathering  
+One of the most requested features is artifact gathering. I have implemented this in v0.1.42 and you can read more about it here: https://github.com/kyranf/robotarmyfactorio/wiki/Artifact-Gathering 
+
+
+
 ###To be continued
