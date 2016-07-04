@@ -1,15 +1,15 @@
 ##How to Make Droids  
 ###Research Required  
-The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The SMG and Rocket droids need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator.
+The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The SMG and Rocket droids need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter module unlocks with "electronics", and the loot chest for artifact gathering is unlocked with Military 1 along with the clockwor riflebot. 
 
-###Assemblers only 
-Droids only be manufactured in an Assembling Machine 2 or higher, due to the 3-4+ ingredients in the recipe. They are in the Military tab. 
+###Assemblers only - not hand-craftable. 
+Droids only be manufactured in an Assembling Machine, of level 2 or higher, due to the 3-4+ ingredients in the recipe. They are in the Military tab. 
 
 ##How to deploy
 Droids are deployed by building a Droid Assembling Machine ([Droid Assembler](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine) ) and inserting the Droid (Undeployed) item into it. The output mod scripts will scan each Droid Assembler's output inventory for a "Deployed" version of a droid and will cause the appropriate droid to spawn nearby the Droid Assembler, in the direction that it is facing (see pipe arrows).
 
 ##Squad Behaviours  
-When a droid spawns, it will look around for the nearest squad to join. Squads are just another nearby droid or group of droids. When enough have grouped up (only happens during spawning, there is no dynamic squad-joining after spawning), they will move off to fight the nearest biters/enemies. They will reveal the map as they go along, so you can monitor their progress. 
+When a droid spawns, it will look around for the nearest squad to join. Squads are just another nearby droid or group of droids. When enough have grouped up (only happens during spawning, there is currently no dynamic squad-joining after spawning), they will move off to fight the nearest biters/enemies. They will reveal the map as they go along, so you can monitor their progress. 
 
 You can configure how many droids need to be in the group before they go off to hunt by adjusting the appropriate value in the mod's config.lua file. 
 
@@ -24,6 +24,8 @@ This means you can purposefully deploy under-sized squads by hand as defenders, 
 A combinator that outputs how many droids are alive, See [Droid-Activity-Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module). Use the Droid Activity Module to automatically limit how many droids you have deployed.
 
 
+##Artifact gathering
+You can have your squads automatically gather nearby alien artifacts by placing down an [Army Loot Chest](https://github.com/kyranf/robotarmyfactorio/wiki/Artifact-Gathering). You can only have one of these loot chests per faction/force/"team", and trying to place more down will fail and print a message. When your force has a loot chest active, squads will pick up artifacts within a certain radius (15 tiles) from the squad's position, and the artifacts will appear immediately in your loot chest.  
 
 
 ##Hints & Tips
