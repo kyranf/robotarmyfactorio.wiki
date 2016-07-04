@@ -1,5 +1,10 @@
 #Currently Known Issues  
 
+- NONE, will update as we find them.
+
+
+
+#Old Known Issues for 0.1.41  
 **Clockwork Riflebot deploy recipe from Droid Assembler is not visible/not unlocking with Military 1 Tech**  
 The recipe will also disappear each time you load a save game. 
  
