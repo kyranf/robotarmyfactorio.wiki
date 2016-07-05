@@ -1,4 +1,8 @@
 #Currently Known Issues  
+- none yet, will update as they are found.
+
+
+#Old Known Issues for 0.1.42  
 
 - loot chest cannot be placed again after you place it the first time. this is because the first chest is still there but it's "invalid" so the new one can't take its place (with the existing code anyway). This is fixed in the next release.
 - if loot chest is invalid, squads trying to put artifacts into it will also cause a crash. This is fixed in the next release. 
