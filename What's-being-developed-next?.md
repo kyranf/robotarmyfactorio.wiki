@@ -5,6 +5,7 @@ I will update this page occasionally to try and keep you guys up to date with my
 - Specialized Droid Assembler "Guard Station" that spawns droids that do not engage in "hunting" behaviour, rather are based from that building as their "home" and will actively defend their nearby area and will spawn up to a set amount of "Garrison" troops. 
 - Flamethrower robot!
 - Investigating tanks
+- Artifact collection to include any item entity with the word "artifact" in its name. Will allow for bobs artifacts, and some others.
 
 
 ##Currently Planned for future releases
