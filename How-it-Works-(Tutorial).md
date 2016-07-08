@@ -13,13 +13,12 @@ When a droid spawns, it will look around for the nearest squad to join. Squads a
 
 You can configure how many droids need to be in the group before they go off to hunt by adjusting the appropriate value in the mod's config.lua file. The default I have set in the mod is 5, but there is nothing stopping you from producing many more than this fast enough that before the squad moves out of joining range, you could have 20+ droids in it. 
 
-If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droid squad (you can see the squad circles using F5), and the newly spawned ones will join that squad and trigger the hunting behaviour if there's enough there. This means you can purposefully deploy under-sized squads by hand as groups of defenders, and let the automated Droid Assemblers deploy your "attacking" units elsewhere to do the hunting. 
-
+If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droid squad (you can see the squad circles using F5), and the newly spawned ones will join that squad and trigger the hunting behaviour if there's enough there. This means you can purposefully deploy under-sized squads by hand as groups of defenders, and let the automated Droid Assemblers deploy your "attacking" units elsewhere for the hunting. 
 
 
 
 ##Droid Activity Module
-A combinator that outputs how many droids are alive, See [Droid-Activity-Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module). Use the Droid Activity Module to automatically limit how many droids you have deployed.
+A combinator that outputs how many droids are alive, See [Droid-Activity-Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module). Use the Droid Activity Module to automatically limit how many droids you have deployed. I use the signal it generates to do a simple "population limit" on all my droid assemblers, with an inserter connected by green or red wire to the Droid Activity Module and a simple logic condition like "count < 200". The inserter will insert droids into the Droid Assembler until the number of active droids reaches 200, and then it will stop inserting. Any time a droid dies, and the number goes below 200, it will insert more.
 
 
 ##Artifact gathering
@@ -27,13 +26,13 @@ You can have your squads automatically gather nearby alien artifacts by placing 
 
 
 ##Hints & Tips
-* If you shoot a droid, it will turn on you and try to kill you!
+* If you shoot a droid, it will turn on you and try to kill you! Same goes for rocket droids, friendly fire can cause some seriously funny (yet expensive) situations. I am working on removing this issue (ignoring friendly fire).
 
 * Your construction bots can and will repair (using repair packs) any nearby Droid soldiers that are damaged. This includes player's personal roboport and construction bots and supply of repair packs.
 
-* If a squad of droids is looking depleted, you can manually place the droid items yourself to spawn more droids, and if you place them close enough they will join that squad. 
+* If a squad of droids is looking depleted, you can manually place the droid items yourself to spawn more droids, and if you place them close enough they will join that squad. Use F5 to see the squad rings. 
 
-* Ship droids out to far-away bases and build a few Droid Assemblers - squads spawned out there are more likely to go and attack biters nearer to that area, and may intercept/delay biter swarms to help defend your outposts.
+* deliver droids items out to far-away bases and build a few Droid Assemblers - squads spawned out there are more likely to go and attack biters nearer to that area, and may intercept/delay biter swarms to help defend your outposts.
 
 * This mod allows you to win a battle of attrition - any new biter bases spawned in the "no mans land" will be targeted first and help squash their ability to grow back after all your hard effort in the battlefield. 
 
