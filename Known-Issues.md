@@ -1,4 +1,9 @@
-#Currently Known Issues    
+#Currently Known Issues for 0.1.44
+- None, will update as I get reports.
+
+
+
+#Old Known Issues for 0.1.43      
 **Mod fails to load in Factorio 0.13.5**  
 - Until I release v0.1.44 you guys can fix your games by deleting lines 234 to 253 in the control.lua file of my mod (the entire on_load () function). I will release a hot-fix soon.
 
