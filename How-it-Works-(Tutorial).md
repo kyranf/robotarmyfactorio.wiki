@@ -1,21 +1,19 @@
 ##How to Make Droids  
 ###Research Required  
-The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The SMG and Rocket droids need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter module unlocks with "electronics", and the loot chest for artifact gathering is unlocked with Military 1 along with the clockwor riflebot. 
+The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The SMG and Rocket droids need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter module unlocks with "electronics", and the loot chest for artifact gathering is unlocked with Military 1 along with the clockwork riflebot. 
 
 ###Assemblers only - not hand-craftable. 
-Droids only be manufactured in an Assembling Machine, of level 2 or higher, due to the 3-4+ ingredients in the recipe. They are in the Military tab. 
+Droids only be manufactured in an Assembling Machine, of level 2 or higher, due to the 3-4+ ingredients in the recipe. The droid recipes are in the Military tab. 
 
 ##How to deploy
-Droids are deployed by building a Droid Assembling Machine ([Droid Assembler](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine) ) and inserting the Droid (Undeployed) item into it. The output mod scripts will scan each Droid Assembler's output inventory for a "Deployed" version of a droid and will cause the appropriate droid to spawn nearby the Droid Assembler, in the direction that it is facing (see pipe arrows).
+Droids are deployed by building a Droid Assembling Machine ([Droid Assembler](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine) ) and inserting the Droid (Undeployed) item into it, for whatever type of droid you wanted to deploy. The mod script will scan each Droid Assembler's output inventory for a "Deployed" version of a droid and will cause the appropriate droid to spawn nearby the Droid Assembler, in the direction that it is facing (see pipe arrows).
 
 ##Squad Behaviours  
-When a droid spawns, it will look around for the nearest squad to join. Squads are just another nearby droid or group of droids. When enough have grouped up (only happens during spawning, there is currently no dynamic squad-joining after spawning), they will move off to fight the nearest biters/enemies. They will reveal the map as they go along, so you can monitor their progress. 
+When a droid spawns, it will look around for the nearest squad to join. Squads are just another nearby droid or group of droids. When enough have grouped up (only happens during spawning, there is currently no dynamic squad-joining after spawning), they will move off to fight the nearest biters/enemies. They will reveal the map as they go along, so you can monitor their progress. If there are no other nearby droids to join, the newly spawned droid will create his own squad and new droids will join this one. 
 
-You can configure how many droids need to be in the group before they go off to hunt by adjusting the appropriate value in the mod's config.lua file. 
+You can configure how many droids need to be in the group before they go off to hunt by adjusting the appropriate value in the mod's config.lua file. The default I have set in the mod is 5, but there is nothing stopping you from producing many more than this fast enough that before the squad moves out of joining range, you could have 20+ droids in it. 
 
-If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droids, and the newly spawned ones will join that squad and perhaps trigger the hunting behaviour if there's enough there. 
-
-This means you can purposefully deploy under-sized squads by hand as defenders, and let automated Droid Assemblers deploy your "attacking" units elsewhere to do the hunting. 
+If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droid squad (you can see the squad circles using F5), and the newly spawned ones will join that squad and trigger the hunting behaviour if there's enough there. This means you can purposefully deploy under-sized squads by hand as groups of defenders, and let the automated Droid Assemblers deploy your "attacking" units elsewhere to do the hunting. 
 
 
 
