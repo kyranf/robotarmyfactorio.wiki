@@ -14,7 +14,9 @@ The droid assembler allows for automated deployment of all of the currently avai
 The recipe to create this building is basically the same as an Assembling Machine 2, but with slightly increased costs because this one is doing something more specialized (that's my excuse anyway). 
 
 ##Hints
-I suggest you place these about 1 assembler's distance apart in vertical lines (due to the right hand side spawning behaviour) so there is enough room to spawn the bots and not get a traffic jam. A reasonable "barracks" design might be 4 or 5 Droid Assemblers getting fed by multiple droid-producing assembling machines or by belt-fed supply. 
+I suggest you place these about 1 assembler's distance apart in lines, all facing the same direction. A reasonable "barracks" design might be 4 or 5 Droid Assemblers getting fed by multiple droid-producing assembling machines or by belt-fed supply. 
+
+DO NOT fence the droids in, their spawn area must have at least one opening for the pathfinder otherwise they can bug out and disband the squad and become wanderers...
 
 Ship droids out to far-away bases and build a few Droid Assemblers - squads spawned out there are more likely to go and attack biters nearer to that area, and may intercept/delay biter swarms to help defend your outposts.
 
