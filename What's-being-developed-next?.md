@@ -6,6 +6,8 @@ I will update this page occasionally to try and keep you guys up to date with my
 - Flamethrower robot!
 - Investigating tanks
 - Artifact collection to include any item entity with the word "artifact" in its name. Will allow for bobs artifacts, and some others.
+- Rally beacon, to recall all active or idle squads, except for the guard squads
+- new GFX sprites for the droids!
 
 
 ##Currently Planned for future releases
