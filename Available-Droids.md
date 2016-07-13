@@ -22,7 +22,7 @@ In small groups placed around your base (assuming min squad size to hunt is set 
 
 
 **SMG Battle Droid**  
-The SMG Battle Droid uses a Submachine-gun as its weapon. As a mid-game unit, this guy can handle up to big-biters without any bullet damage upgrades. With shorter range than a riflebot, these units are still very good for fast killing of weak biters and for protecting blobs of riflebots or rocket droids. Damage scales with the bullet damage upgrades, making these able to kill large biters and behemoths in late-game, but you will still need a lot of them. These units should be the mainstay of any automated army set-up, useful for deployment in small groups for active defence, or large swarms to overrun biter nests with support from rocket droids. 
+The SMG Battle Droid uses a Submachine-gun as its weapon. As a mid-game unit, this guy can handle up to big-biters without any bullet damage upgrades. With shorter range than a riflebot, these units are still very good for fast killing of weak biters and for protecting blobs of riflebots or rocket droids. Damage scales with the bullet damage upgrades, making these able to kill large biters and behemoths (just not quickly..) in late-game, but you will still need a lot of them. These units should be the mainstay of any automated army set-up, useful for deployment in small groups for active defence, or large swarms to overrun biter nests with support from rocket droids. 
 
 The below picture shows the SMG Battle Droid as red, but they have since changed to be yellow. 
 ![SMG droid in action]
