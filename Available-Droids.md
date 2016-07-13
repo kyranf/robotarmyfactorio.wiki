@@ -39,3 +39,7 @@ The rocket bot is blue, because he feels a little "blue" for being such a team-k
 
  
 
+**Terminator**  
+The terminator is a late/end game droid soldier with dual lasers and exoskeleton speed legs! These guys can rampage through the world slaughtering natives and collecting alien artifacts faster than any other unit type. The can quickly kill the largest of the aliens, but can sometimes get distracted (and lose effectiveness) by swarms of smaller units, so it can be beneficial to support them with SMG or rifle droids. They benefit from Combat Robot Damage upgrades, and are best deployed in groups of 10-20 for maximum longevity. 
+
+![Terminators in action](http://images.akamai.steamusercontent.com/ugc/263834439532555404/A22F9EB489800A2041AD8039A03E40D90705A370/)
