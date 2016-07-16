@@ -2,12 +2,9 @@
 I will update this page occasionally to try and keep you guys up to date with my design intentions and upcoming features for the next release.
 
 ##Currently Planned for next release  
-- Specialized Droid Assembler "Guard Station" that spawns droids that do not engage in "hunting" behaviour, rather are based from that building as their "home" and will actively defend their nearby area and will spawn up to a set amount of "Garrison" troops. 
 - Flamethrower robot!
 - Investigating tanks
-- Artifact collection to include any item entity with the word "artifact" in its name. Will allow for bobs artifacts, and some others.
-- Rally beacon, to recall all active or idle squads, except for the guard squads
-- new GFX sprites for the droids!
+- patrol pole, to set up patrol chains for guard station squads
 
 
 ##Currently Planned for future releases
