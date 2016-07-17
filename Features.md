@@ -1,3 +1,4 @@
+This page covers an assortment of features that might not have their own page on the wiki.
 
 ### Squads reveal map chunks they occupy
 As squads adventure into the darkness to fight the biter hordes, they reveal the area they are in so that the players who are on the same force as them can keep track of their progress and see how they are going by examining the map.  
