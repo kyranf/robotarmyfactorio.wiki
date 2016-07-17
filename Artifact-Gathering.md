@@ -1,9 +1,11 @@
 ##Artifact Gathering
 A feature of this mod is the ability for your squads to gather artifacts while they are rampaging through the world killing the natives of Nauvis. 
 
-![](http://images.akamai.steamusercontent.com/ugc/258211665257230913/16A5B9AA1A05A8FDE8F070414E94DE25B6BAA2FC/)
+![](http://imgur.com/oLmJx08)
 
-Seen in the image above is the new "Army loot chest" which is where the collected alien artifacts will appear (instantly). The chest is the chest-like object with the three alien artifact icons on the front - to make it obvious :). Also shown in the image on the left is the Droid Activity Module (counts how many droids you have alive) and on the right is the new graphic for the Droid Assembler.
+Seen in the image above is the new "Army loot chest" which is where the collected alien artifacts will appear (instantly). The chest is the chest-like object with the three alien artifact icons on the front - to make it obvious :). The artifact gathering will also pick up other mod's artifacts such as the small and coloured ones from Bob's mods. See proof below!
+
+![](http://imgur.com/qm6zAUP)
 
 **How does it work?**  
 
