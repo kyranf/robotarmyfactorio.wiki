@@ -1,4 +1,5 @@
 # Droid Guard Station
+Icon: ![](http://i.imgur.com/gjrR1Jl.png)
 ![](http://images.akamai.steamusercontent.com/ugc/266093849982049992/887A9ADD140DA7060D5E855AC2DCCA8FEC1258FD/)
 
 The Droid Guard Station is a variant of the Droid Assembler which operates in much the same way (insert droid items, it spawns them) except it has the following additional behaviours:
