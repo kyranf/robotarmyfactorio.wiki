@@ -1,11 +1,11 @@
 ##Artifact Gathering
 A feature of this mod is the ability for your squads to gather artifacts while they are rampaging through the world killing the natives of Nauvis. 
 
-![](http://i.imgur.com/8qlrcoB.jpg)
+![](http://i.imgur.com/oLmJx08.jpg)
 
 Seen in the image above is the new "Army loot chest" which is where the collected alien artifacts will appear (instantly). The chest is the chest-like object with the three alien artifact icons on the front - to make it obvious :). The artifact gathering will also pick up other mod's artifacts such as the small and coloured ones from Bob's mods. See proof below!
 
-![](http://i.imgur.com/oLmJx08.jpg)
+![](http://i.imgur.com/qm6zAUP.jpg)
 
 **How does it work?**  
 
