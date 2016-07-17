@@ -39,4 +39,4 @@ The rocket bot is intended to support SMG and riflebots in mid-game combat again
 **Terminator**  
 The terminator is a late/end game droid soldier with dual lasers and high speed treads! These guys can rampage through the world slaughtering natives and collecting alien artifacts faster than any other unit type. They can quickly kill the largest of the aliens, but can sometimes get distracted (and lose effectiveness) by swarms of smaller units, so it can be beneficial to support them with SMG or rifle droids. They benefit from Combat Robot Damage upgrades, and are best deployed in groups of 10-20 for maximum longevity. 
 
-![Terminators in action](http://images.akamai.steamusercontent.com/ugc/266093849982065897/9705628116F032154B05488D03F66DD71864259B/)
+![Terminators in action](http://i.imgur.com/0Xhm4y8.jpg)
