@@ -13,18 +13,17 @@ Deployed item - only exists for a short time before being consumed to spawn a dr
 
 
 **Clockwork Riflebot**    
-The slow green droid with a rifle is the new Clockwork Riflebot - an early game troop you can use as a very capable yet cheap stand-off and skirmishing force. They are very low-tech, and require only green circuits, gears, and copper plates. Imagine a brass clockwork soldier that's kind of slow and shitty, but is deadly accurate and despite being slow in fire rate, packs a punch that one-hit kills early game biters. 
+The slow droid with a rifle is the new Clockwork Riflebot - an early game troop you can use as a very capable yet cheap stand-off and skirmishing force. They are very low-tech, and require only green circuits, gears, and copper plates. Imagine a brass clockwork soldier that's kind of slow and shitty, but is deadly accurate and despite being slow in fire rate, packs a punch that one-hit kills early game biters. 
 
-In small groups placed around your base (assuming min squad size to hunt is set to something other than 1!) to supplement turrets (they have infinite ammo remember!), they can easily fend off biter raids and will slowly self-heal as with all droids. The clockwork riflebot scales into the mid-game by taking advantage of the gun bullet damage and fire rate research along with the player's SMG. (In fact, the SMG battle droids also use these same bonuses.) 
+In small groups placed around your base (either below size to hunt, or using guard stations) to supplement turrets (they have infinite ammo remember!), they can easily fend off early-game biter raids and will slowly self-heal as with all droids. The clockwork riflebot scales into the mid-game by taking advantage of the gun bullet damage and fire rate research along with the player's SMG. (In fact, the SMG battle droids also use these same bonuses.) 
 
 ![Clockwork Riflebot in action](http://i.imgur.com/3bdpQBL.jpg)
 ![](http://i.imgur.com/jd44c3g.jpg)
 
 
-**SMG Battle Droid**  
-The SMG Battle Droid uses a Submachine-gun as its weapon. As a mid-game unit, this guy can handle up to big-biters without any bullet damage upgrades. With shorter range than a riflebot, these units are still very good for fast killing of weak biters and for protecting blobs of riflebots or rocket droids. Damage scales with the bullet damage upgrades, making these able to kill large biters and behemoths (just not quickly..) in late-game, but you will still need a lot of them. These units should be the mainstay of any automated army set-up, useful for deployment in small groups for active defence, or large swarms to overrun biter nests with support from rocket droids. 
+**Battle Droid**  
+The Battle Droid uses a low calibre Gatling gun as its weapon. As a mid-game unit, this guy can handle up to big-biters with some bullet damage upgrades. With shorter range than a riflebot, these units are still very good for fast killing of weak biters and for protecting blobs of riflebots or rocket droids. Damage scales with the bullet damage upgrades, making these able to kill large biters and behemoths (just not quickly..) in late-game, but you will still need a lot of them. These units should be the mainstay of any automated army set-up, useful for deployment in small groups for active defence, or large swarms to overrun biter nests with support from rocket droids. 
 
-The below picture shows the SMG Battle Droid as red, but they have since changed to be yellow. 
 ![SMG droid in action]
 (http://i.imgur.com/NnfGv4I.jpg)
 
