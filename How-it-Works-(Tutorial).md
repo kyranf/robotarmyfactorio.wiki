@@ -8,6 +8,9 @@ Droids only be manufactured in an Assembling Machine, of level 2 or higher, due 
 ##How to deploy
 Droids are deployed by building a Droid Assembling Machine ([Droid Assembler](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine) ) and inserting the Droid (Undeployed) item into it, for whatever type of droid you wanted to deploy. The mod script will scan each Droid Assembler's output inventory for a "Deployed" version of a droid and will cause the appropriate droid to spawn nearby the Droid Assembler, in the direction that it is facing (see pipe arrows). You can also deploy droids simply by having the items in your hand and clicking to place like any other object/item. This means you can keep a pocket-army with you for tight situations. 
 
+##Guard Stations
+In addition to automatically deploying droids from Droid Assemblers to attack nearby biters, you can build Droid Guard Stations and put droid items in for deployment, the same as with the Droid Assemblers. The guard stations allow you to have a group of droids (10, currently) defend their nearby area (they will not go hunting). The guard station will not spawn any more droids if it counts more than 10 within 16 tile radius. See more info about this feature [here](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Guard-Station) 
+
 ##Squad Behaviours  
 When a droid spawns, it will look around for the nearest squad to join. Squads are just another nearby droid or group of droids. When enough have grouped up (only happens during spawning, there is currently no dynamic squad-joining after spawning), they will move off to fight the nearest biters/enemies. They will reveal the map as they go along, so you can monitor their progress. If there are no other nearby droids to join, the newly spawned droid will create his own squad and new droids will join this one. 
 
@@ -23,6 +26,7 @@ A combinator that outputs how many droids are alive, See [Droid-Activity-Module]
 
 ##Artifact gathering
 You can have your squads automatically gather nearby alien artifacts by placing down an [Army Loot Chest](https://github.com/kyranf/robotarmyfactorio/wiki/Artifact-Gathering). You can only have one of these loot chests per faction/force/"team", and trying to place more down will fail and print a message. When your force has a loot chest active, squads will pick up artifacts within a certain radius (15 tiles) from the squad's position, and the artifacts will appear immediately in your loot chest.  
+
 
 
 ##Hints & Tips
