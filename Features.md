@@ -6,7 +6,8 @@ See image below, showing a chain of squads of 5-6 droids going out into unexplor
 
 
 ### Artifact Gathering  
-One of the most requested features is artifact gathering. I have implemented this in v0.1.42 and you can read more about it here: https://github.com/kyranf/robotarmyfactorio/wiki/Artifact-Gathering 
+One of the most requested features is artifact gathering. I have implemented this in v0.1.42 and you can read more about it here: https://github.com/kyranf/robotarmyfactorio/wiki/Artifact-Gathering  
+The mod now supports collecting Bob's Mods artifacts too!
 
 
 
