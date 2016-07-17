@@ -26,7 +26,7 @@ The Battle Droid uses a low calibre Gatling gun as its weapon. As a mid-game uni
 
 ![SMG droid in action]
 (http://i.imgur.com/NnfGv4I.jpg)
-
+![](http://i.imgur.com/PecqZtx.jpg)
 
 
 **Rocket Droid**  
