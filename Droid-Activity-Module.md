@@ -6,5 +6,5 @@ This is a fake "Constant Combinator" where the output is automatically updated (
 ![Droid Counter]
 (http://images.akamai.steamusercontent.com/ugc/257083480434295149/17F26E8D4FC3EDA4280FC92E26542FF66D324B70/)
 
-
+![](https://drive.google.com/file/d/0Bw_A6Iq31MUwMFJfQUgxWUozU28/view?usp=sharing)
 This allows you to set your own "population cap" for how many are deployed at any single point in time. As droids die, more can be spawned. Just make sure to keep up with production!
