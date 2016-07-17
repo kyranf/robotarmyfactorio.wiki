@@ -1,5 +1,5 @@
 # Rally Point
-
+Icon: ![](http://i.imgur.com/koxwuN0.png)
 ![](http://images.akamai.steamusercontent.com/ugc/266093849982054637/3B092F1D68185F834F5490B956EE77A017831261/)
 
 The Rally Point is a utility object you can place that will command all squads except for Guard Station squads to move to a position near the base of the rally point. THE CALL TO RALLY SQUADS ONLY HAPPENS ONCE - WHEN YOU FIRST PLACE THE RALLY POINT! If you want to call the rally again, or the first one didn't seem to work, place new ones, or pick up the first and place it down again. The action is triggered by placing it. 
