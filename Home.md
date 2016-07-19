@@ -15,8 +15,8 @@ Basic overview of gameplay (old, from 0.1.3):
 Visit some of the other wiki pages to learn more about the mod and it's content.
 
 Some other pages are:     
-[Droid Assembling Machine](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)
-[Droid Activity Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module)
-[Features otherwise not mentioned](https://github.com/kyranf/robotarmyfactorio/wiki/Features)
-[Known Issues](https://github.com/kyranf/robotarmyfactorio/wiki/Known-Issues)
-[Available Droids](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)
+[Droid Assembling Machine](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine)  
+[Droid Activity Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module)  
+[Features otherwise not mentioned](https://github.com/kyranf/robotarmyfactorio/wiki/Features)  
+[Known Issues](https://github.com/kyranf/robotarmyfactorio/wiki/Known-Issues)  
+[Available Droids](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)  
