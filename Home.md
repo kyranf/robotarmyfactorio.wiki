@@ -6,7 +6,7 @@ The concept is simple - manufacture  droid soldiers, and insert them into a Droi
 
 When the squad is large enough (currently 5 by default, change it in config.lua) the squad will begin moving to attack the nearest biter nest (within 2.5k tiles) or other enemy force's units/buildings.
 
-Please visit the [How it Works](https://github.com/kyranf/robotarmyfactorio/wiki/How-it-Works-(Tutorial)) page for an overview of what you can do with the mod and how it works. 
+### Please visit the [How it Works](https://github.com/kyranf/robotarmyfactorio/wiki/How-it-Works-(Tutorial)) page for an overview of what you can do with the mod and how it works. 
 
 Basic overview of gameplay (old, from 0.1.3):    
 [Youtube: How to make an army](https://youtu.be/NOHvpOUGzwU)      
