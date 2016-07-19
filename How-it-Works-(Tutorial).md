@@ -32,6 +32,8 @@ To help clean up your battlefield or find random lost squads, you can build and 
 
 
 ##Hints & Tips
+* Do NOT deploy droids in the middle of spaghetti - they are allergic to pasta, and will not have a good time. Please deploy droids in a mostly-clear area, and make sure they have a reasonably large size hole in whatever walls are nearby so they can properly path-find their way out. They WILL get trapped in spaghetti-madness, and it's best to just make "barracks" out on the perimeter walls of your factory where you deploy the droids (for hunting) or set up guard stations (for active defence)  
+
 * If you shoot a droid, it will turn on you and try to kill you! Same goes for rocket droids, friendly fire can cause some seriously funny (yet expensive) situations. I am working on removing this issue (ignoring friendly fire).
 
 * Your construction bots can and will repair (using repair packs) any nearby Droid soldiers that are damaged. This includes player's personal roboport and construction bots and supply of repair packs.
