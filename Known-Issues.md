@@ -1,4 +1,11 @@
-#Currently Known Issues for 0.1.44
+#Known issues for 0.2.0  
+**Crash when placing rally point without first having placed any droids**  
+The code that rallies squads doesn't check that your squad table is empty or not before trying to use it. This causes a crash. Do not place a rally point down until there has been at least one droid placed.
+
+**Unknown crashes can still happen**  
+Actual game crash bug reports should go to the Factorio Forums in the bug report section, make sure to include the log and whatever save you can, that is as close to the crash event as possible.
+
+#Old Known Issues for 0.1.44
 - None, will update as I get reports.
 
 
