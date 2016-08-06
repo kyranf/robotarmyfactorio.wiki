@@ -1,6 +1,6 @@
 ##How to Make Droids  
 ###Research Required  
-The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The SMG and Rocket droids need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter module unlocks with "electronics", and the loot chest for artifact gathering is unlocked with Military 1 along with the clockwork riflebot. 
+The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The Battle droid, Rocket droid, and Firebot need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter and settings modules unlock with "electronics" tech, and the loot chest for artifact gathering is unlocked with Military 1 along with the clockwork riflebot, the rally beacon, and patrol pole. 
 
 ###Assemblers only - not hand-craftable. 
 Droids only be manufactured in an Assembling Machine, of level 2 or higher, due to the 3-4+ ingredients in the recipe. The droid recipes are in the Military tab. 
@@ -14,9 +14,9 @@ In addition to automatically deploying droids from Droid Assemblers to attack ne
 ##Squad Behaviours  
 When a droid spawns, it will look around for the nearest squad to join. Squads are just another nearby droid or group of droids. When enough have grouped up (only happens during spawning, there is currently no dynamic squad-joining after spawning), they will move off to fight the nearest biters/enemies. They will reveal the map as they go along, so you can monitor their progress. If there are no other nearby droids to join, the newly spawned droid will create his own squad and new droids will join this one. 
 
-You can configure how many droids need to be in the group before they go off to hunt by adjusting the appropriate value in the mod's config.lua file. The default I have set in the mod is 5, but there is nothing stopping you from producing many more than this fast enough that before the squad moves out of joining range, you could have 20+ droids in it. 
+You can configure how many droids need to be in the group before they go off to hunt by adjusting the appropriate value in the mod's config.lua file or as of 0.2.1 you can use the settings module and adjust it in-game (preferred method!). The default I have set in the mod is 10, but there is nothing stopping you from producing many more than this fast enough that before the squad moves out of joining range, you could have 20+ droids in it. 
 
-If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droid squad (you can see the squad circles using F5), and the newly spawned ones will join that squad and trigger the hunting behaviour if there's enough there. This means you can purposefully deploy under-sized squads by hand as groups of defenders, and let the automated Droid Assemblers deploy your "attacking" units elsewhere for the hunting. 
+If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droid squad (you can see the squad circles using F5 and having turned on "unit group info" in the F4 menu), and the newly spawned ones will join that squad and trigger the hunting behaviour if there's enough there. This means you can purposefully deploy under-sized squads by hand as groups of defenders, and let the automated Droid Assemblers deploy your "attacking" units elsewhere for the hunting. 
 
 
 
@@ -30,11 +30,18 @@ You can have your squads automatically gather nearby alien artifacts by placing 
 ##Rally Point
 To help clean up your battlefield or find random lost squads, you can build and place a rally point to trigger all squads on your force (EXCEPT guard squads!) to move-to the position of the rally point. Read more about the rally point [here](https://github.com/kyranf/robotarmyfactorio/wiki/Rally-Point) 
 
+##Patrolling
+To see info about the new patrol system see here: [patrol poles](https://github.com/kyranf/robotarmyfactorio/wiki/Patrolling)  
+Basically you can set up chains of a special power pole type object using green wires to join them, and guard station squads can be made to patrol along the length of the patrol route. Keep in mind this is WIP, and there might be pathfinding issues and traffic jams in some cases. Try to spread out the patrol route and have a fairly long gap between posts.
+
+
+To see info about the new settings module, see here: [settings module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Settings-Module)  
+To see info about the new firebot, see the available droids page here: [available droids](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)  
+
+
 
 ##Hints & Tips
 * Do NOT deploy droids in the middle of spaghetti - they are allergic to pasta, and will not have a good time. Please deploy droids in a mostly-clear area, and make sure they have a reasonably large size hole in whatever walls are nearby so they can properly path-find their way out. They WILL get trapped in spaghetti-madness, and it's best to just make "barracks" out on the perimeter walls of your factory where you deploy the droids (for hunting) or set up guard stations (for active defence)  
-
-* If you shoot a droid, it will turn on you and try to kill you! Same goes for rocket droids, friendly fire can cause some seriously funny (yet expensive) situations. I am working on removing this issue (ignoring friendly fire).
 
 * Your construction bots can and will repair (using repair packs) any nearby Droid soldiers that are damaged. This includes player's personal roboport and construction bots and supply of repair packs.
 
