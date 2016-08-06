@@ -10,3 +10,7 @@ This is a fake "Constant Combinator" where the output is automatically updated (
 ![](http://i.imgur.com/3xuyusW.jpg)  <- Counter up close
 
 This allows you to set your own "population cap" for how many are deployed at any single point in time. As droids die, more can be spawned. Just make sure to keep up with production!
+
+
+### New in 0.2.1 - All droids have individual type counts!  
+All droid types (5, now with Firebot) now have individual count values in addition to the total population. Enjoy! 
