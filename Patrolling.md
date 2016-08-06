@@ -8,4 +8,4 @@ The way patrolling works, is a squad originating from a Droid Guard Station will
 The patrol pole is unlocked at the same time as many other Robot Army buildings, when you research Military 1. 
 
 ## Example Video  
-![Patrol preview](https://youtu.be/ds4Z2zUlXIs)
+[Patrol preview video](https://youtu.be/ds4Z2zUlXIs)
