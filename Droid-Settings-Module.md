@@ -1,4 +1,5 @@
 ### Droid Settings Module  
+![](http://i.imgur.com/6hzLeM0.png)
 You can use the Droid Settings Module to adjust your force's squad settings like squad size, hunt radius, guard garrison size, and the retreat size for squads that lose troops in battle.
 
 ## You can only build one per force! Just like the loot chest.  
