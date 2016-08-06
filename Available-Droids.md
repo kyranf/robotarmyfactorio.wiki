@@ -38,7 +38,8 @@ The rocket bot is intended to support SMG and riflebots in mid-game combat again
 **Firebot**  
 The firebot is a mid-late game unit which has more health than a normal battle droid, and carries a flamethrower for a weapon. This bot can cause forest fires and the messy results of their weapons can harm weaker friendly bots! The Firebot works well in mixed squads with rocket-bots or in late-game as swarm-killing support for terminators. Firebots are 100% immune to fire damage so they will happily co-exist in large groups. 
 
-![Firebot in action](http://i.imgur.com/312jncQ.png)
+![Firebot in action](http://i.imgur.com/312jncQ.png)  
+[Video of firebot during development](https://youtu.be/HQS8OsCE7qc)
 
 
 **Terminator**  
