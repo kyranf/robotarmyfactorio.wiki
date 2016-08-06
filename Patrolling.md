@@ -1,4 +1,5 @@
-# Patrolling
+# Patrolling  
+![](http://i.imgur.com/3wE7OYx.png)  
 
 As of 0.2.1, you can now designate patrol routes using a special power pole called a "Droid Patrol Pole" which is a red tinted medium-electric-pole (subject to change, with custom artwork..). 
 
