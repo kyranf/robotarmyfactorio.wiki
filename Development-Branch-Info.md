@@ -9,6 +9,7 @@ See the [What's being developed next?](https://github.com/kyranf/robotarmyfactor
 
 ## What's new in the current Dev Branch? (compared to last stable release)  
 
- NONE 
+none yet
+ 
 
 
