@@ -2,9 +2,10 @@
 I will update this page occasionally to try and keep you guys up to date with my design intentions and upcoming features for the next release.
 
 ##Currently Planned for next release  
-- Flamethrower robot!
-- Investigating tanks
-- patrol pole, to set up patrol chains for guard station squads
+- Adjusting behaviour of rally point to be more useful/intuitive. 
+- tech unlocks for all droids, techs for damage upgrades for all droids (non-vanilla now)
+- engineer droid (base repair, or combat medic for other droids in squad)
+
 
 
 ##Currently Planned for future releases
