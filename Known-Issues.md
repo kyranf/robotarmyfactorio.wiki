@@ -1,4 +1,9 @@
-#Known issues for 0.2.0  
+#Known Issues for 0.2.2
+`Error while running the event handler: __robotarmy__/robolib/Squad.lua:105: LuaUnitGroup doesn't contain key surface.`  
+This means you aren't running a recent version of Factorio. Update your game to AT LEAST Factorio v0.13.14, as this is when they introduced the ability to access a LuaUnitGroup's Surface parameter, which if it's missing, means you have an old version (where the parameter doesn't exist).
+
+
+#Old Known issues for 0.2.0  
 **Crash when placing rally point without first having placed any droids**  
 The code that rallies squads doesn't check that your squad table is empty or not before trying to use it. This causes a crash. Do not place a rally point down until there has been at least one droid placed.
 
