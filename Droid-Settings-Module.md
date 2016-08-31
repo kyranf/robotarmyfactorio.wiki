@@ -1,7 +1,7 @@
 ### Droid Settings Module  
 ![](http://i.imgur.com/6hzLeM0.png)  
 
-Note: for information on controlling how many droids are deployed, like counting how many are alive, please see the "Droid Activity Module" wiki page instead.
+_Note: for information on controlling how many droids are deployed, like counting how many are alive, please see the ["Droid Activity Module"](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module) wiki page instead._
 
 You can use the Droid Settings Module to adjust your force's squad settings like squad size, hunt radius, guard garrison size, and the retreat size for squads that lose troops in battle.
 
