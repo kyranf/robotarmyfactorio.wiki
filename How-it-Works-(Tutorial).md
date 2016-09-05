@@ -2,6 +2,8 @@
 ###Research Required  
 The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The Battle droid, Rocket droid, and Firebot need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter and settings modules unlock with "electronics" tech, and the loot chest for artifact gathering is unlocked with Military 1 along with the clockwork riflebot, the rally beacon, and patrol pole. 
 
+For the new flying robot units, you need "Combat Robotics" research. This unlocks the Defender, Distractor, and Destroyer type robot combat units. You build and deploy these in the same way as the droids.
+
 ###Assemblers only - not hand-craftable. 
 Droids only be manufactured in an Assembling Machine, of level 2 or higher, due to the 3-4+ ingredients in the recipe. The droid recipes are in the Military tab. 
 
@@ -38,6 +40,8 @@ Basically you can set up chains of a special power pole type object using green 
 To see info about the new settings module, see here: [settings module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Settings-Module)  
 To see info about the new firebot, see the available droids page here: [available droids](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)  
 
+##Flying Combat Robots  
+For the new flying robot units, you need "Combat Robotics" research. This unlocks the Defender, Distractor, and Destroyer type robot combat units. You build and deploy these in the same way as the droids. The combat robots are weaker but have strength in numbers. The balancing is such that once you get the next level of robot, there is not too much point in having the weaker ones except as a distraction. These robots fly, and have no collision box so you can stack a lot of them together for high damage. 50-100 of them can be in a small space. One technique might be to combine some of these in squads with droids to add firepower. Another might be to use Settings module and turn squad size up to 100 and deploy large masses of Defender + Distractor robots. 
 
 
 ##Hints & Tips
