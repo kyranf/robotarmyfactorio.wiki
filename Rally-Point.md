@@ -12,3 +12,8 @@ Squads that are already in combat may not retreat, but they will try once the co
 Squads that are in "retreat" mode because they have lost too many squad members will be called to the rally point.
 
 Squads that were hunting, but successfully responded to the rally point, will stay there until the rally point is removed and then they will go back out hunting again.
+
+
+TIP:
+If you place some of these, but forget where they are and just want them gone, then use this in-game command:
+/c for i,j in pairs(game.player.surface.find_entities_filtered({name="rally-beacon", force=game.player.force})) do if (j and j.valid) then j.destroy() end end
