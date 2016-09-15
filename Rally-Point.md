@@ -15,5 +15,6 @@ Squads that were hunting, but successfully responded to the rally point, will st
 
 
 TIP:
-If you place some of these, but forget where they are and just want them gone, then use this in-game command:
+If you place some of these, but forget where they are and just want them gone, then use this in-game command:  
+
 /c for i,j in pairs(game.player.surface.find_entities_filtered({name="rally-beacon", force=game.player.force})) do if (j and j.valid) then j.destroy() end end
