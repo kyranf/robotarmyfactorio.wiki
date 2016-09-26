@@ -16,7 +16,7 @@ I will update this page occasionally to try and keep you guys up to date with my
 
 - more AI for various functionality of the existing squad mechanics, like selecting, giving orders to move/guard/patrol
 
-- APC vehicle (modified tank) with fast 20mm explosive cannon, inventory auto-deploys and recovers combat droids during/after battle.
+- APC vehicle (modified tank) with fast small calibre cannon with explosive shells, inventory auto-deploys and recovers combat droids during/after battle.
 
 
 ##Long-term plans  
