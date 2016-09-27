@@ -1,4 +1,11 @@
-#Known Issues for 0.2.2
+#Known Issues for 0.2.3
+-Retreat size is broken - global settings module will not overwrite it correctly, code still uses whatever value is set in config.lua file. 
+
+-flying bots are affected by transport belts and will not path over walls :(
+
+
+
+#Old Known Issues for 0.2.2
 `Error while running the event handler: __robotarmy__/robolib/Squad.lua:105: LuaUnitGroup doesn't contain key surface.`  
 This means you aren't running a recent version of Factorio. Update your game to AT LEAST Factorio v0.13.14, as this is when they introduced the ability to access a LuaUnitGroup's Surface parameter, which if it's missing, means you have an old version (where the parameter doesn't exist).
 
