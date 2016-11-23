@@ -9,7 +9,15 @@ See the [What's being developed next?](https://github.com/kyranf/robotarmyfactor
 
 ## What's new in the current Dev Branch? (compared to last stable release)  
 
-none yet, but check last commit messages on the dev branch just in case!
+* Droid Assemblers self-limit spawning around them to max 1.5x squad hunting size to avoid run-away-spawning situations (spawning into a huge blob and making a mess)
+
+* new config file options for squad targeting mechanisms - assembler-centered, squad-centered, or "radius clear" around assembler and then squad-centered if the radius is clear. 
+
+* super complicated logic and automatic failure recovery for squads who have issues pathfinding or otherwise failing orders - automatic squad disbanding and recovery and joining nearby squads after retreat. 
+
+* rebalancing of droid build times
+
+* massive performance improvements, distributed squad AI processing across multiple game ticks instead of all at once
  
 
 
