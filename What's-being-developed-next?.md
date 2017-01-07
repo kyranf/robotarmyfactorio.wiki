@@ -21,3 +21,14 @@ I will update this page occasionally to try and keep you guys up to date with my
 
 ##Long-term plans  
 - stuff, will add more later.
+
+
+
+##Other mod ideas of mine  
+I plan on making some more smaller utility mods, such as:
+
+#Alpha game aliens - "Zombie mod"  
+The game way back in early development had humanoid aliens called "Creepers". I have already got a working mod that replaces all small biters with creepers instead (I have the full graphics sheets for them). It's an interesting addition, and the stats for the creepers (which I made up myself) make them harder than normal small biters. Goes well with Robot Army and the AI mod called "Rampant AI". 
+
+#Civilians  
+I want to make an industrial housing building similar to a biter nest, but humanoid (player character sprites) units spawn from them and walk around, just like idle biters. They are all armed with pistols and can defend themselves a little bit, and I will come up with some useful economic bonus or counter or stats or game mechanic to feed them or something like that. 
