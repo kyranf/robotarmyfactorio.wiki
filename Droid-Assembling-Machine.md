@@ -7,13 +7,13 @@ The Droid Assembling Machine is used to automate the robot army deployment proce
 
 You can see the new graphic as of v0.1.42 above in the image. The building is on the right. 
 
-##What it spawns
+## What it spawns
 The droid assembler allows for automated deployment of all of the currently available droids. [See here for the droids you can spawn](https://github.com/kyranf/robotarmyfactorio/wiki/Available-Droids)
 
-##Recipe
+## Recipe
 The recipe to create this building is basically the same as an Assembling Machine 2, but with slightly increased costs because this one is doing something more specialized (that's my excuse anyway). 
 
-##Hints
+## Hints
 I suggest you place these about 1 assembler's distance apart in lines, all facing the same direction. A reasonable "barracks" design might be 4 or 5 Droid Assemblers getting fed by multiple droid-producing assembling machines or by belt-fed supply. 
 
 DO NOT fence the droids in, their spawn area must have at least one opening for the pathfinder otherwise they can bug out and disband the squad and become wanderers...
