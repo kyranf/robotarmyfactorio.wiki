@@ -48,4 +48,4 @@ The terminator is a late/end game droid soldier with dual lasers and high speed 
 
 ## Flying Combat Robots
 There are also flying robots which are basically the same as the Defender, Distractor, and Destroyer combat bots from the vanilla game - swarms of cheap flying bots are needed in large numbers.
-
+See https://github.com/kyranf/robotarmyfactorio/wiki/Flying-Combat-Robots
