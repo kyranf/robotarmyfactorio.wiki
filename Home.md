@@ -1,4 +1,4 @@
-#Welcome to the Robot Army wiki!
+## Welcome to the Robot Army wiki!
 
 This is a Factorio Mod based around the need of many players to have a way to wage glorious automated war on the biters - or other players if playing a PvP mod/scenario. 
 
