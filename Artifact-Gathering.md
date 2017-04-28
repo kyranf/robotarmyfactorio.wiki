@@ -1,4 +1,4 @@
-##Artifact Gathering
+## Artifact Gathering - Obsolete as of Factorio 0.15 and Robot Army 0.3.0
 A feature of this mod is the ability for your squads to gather artifacts while they are rampaging through the world killing the natives of Nauvis. 
 
 ![](http://i.imgur.com/oLmJx08.jpg)
