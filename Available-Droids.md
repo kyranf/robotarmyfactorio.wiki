@@ -9,8 +9,6 @@ Undeployed item - placed by player or inserted into Droid Assembler for spawning
 Deployed item - only exists for a short time before being consumed to spawn a droid near the assembler. These icons have no border or grey background.
 ![Deployed Droid](http://i.imgur.com/hUMe3Vi.png)
 
-There are also flying robots which are basically the same as the Defender, Distractor, and Destroyer combat bots from the vanilla game - swarms of cheap flying bots are needed in large numbers.
-
 
 **Clockwork Riflebot**    
 The slow droid with a rifle is the new Clockwork Riflebot - an early game troop you can use as a very capable yet cheap stand-off and skirmishing force. They are very low-tech, and require only green circuits, gears, and copper plates. Imagine a brass clockwork soldier that's kind of slow and shitty, but is deadly accurate and despite being slow in fire rate, packs a punch that one-hit kills early game biters. 
@@ -46,3 +44,9 @@ The firebot is a mid-late game unit which has more health than a normal battle d
 The terminator is a late/end game droid soldier with dual lasers and high speed treads! These guys can rampage through the world slaughtering natives and collecting alien artifacts faster than any other unit type. They can quickly kill the largest of the aliens, but can sometimes get distracted (and lose effectiveness) by swarms of smaller units, so it can be beneficial to support them with SMG or rifle droids. They benefit from Combat Robot Damage upgrades, and are best deployed in groups of 10-20 for maximum longevity. 
 
 ![Terminators in action](http://i.imgur.com/0Xhm4y8.jpg)
+
+
+
+## Flying Combat Robots
+There are also flying robots which are basically the same as the Defender, Distractor, and Destroyer combat bots from the vanilla game - swarms of cheap flying bots are needed in large numbers.
+
