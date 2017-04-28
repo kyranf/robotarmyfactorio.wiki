@@ -9,7 +9,7 @@ Undeployed item - placed by player or inserted into Droid Assembler for spawning
 Deployed item - only exists for a short time before being consumed to spawn a droid near the assembler. These icons have no border or grey background.
 ![Deployed Droid](http://i.imgur.com/hUMe3Vi.png)
 
-
+There are also flying robots which are basically the same as the Defender, Distractor, and Destroyer combat bots from the vanilla game - swarms of cheap flying bots are needed in large numbers.
 
 
 **Clockwork Riflebot**    
