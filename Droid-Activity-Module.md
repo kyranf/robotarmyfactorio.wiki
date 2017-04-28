@@ -1,4 +1,4 @@
-##Droid Activity Module
+## Droid Activity Module
 Icon: ![](http://i.imgur.com/NTiQrxC.png)  
 
 This is used to count how many droids are currently alive in your force. Use this to help limit your population. 
