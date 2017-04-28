@@ -4,7 +4,7 @@ This is a Factorio Mod based around the need of many players to have a way to wa
 
 The concept is simple - manufacture  droid soldiers, and insert them into a Droid Assembler where they are produced (spawned nearby). The newly created soldier will join a nearby squad if one exists, or it will start its own squad and wait until more robots join.
 
-When the squad is large enough (currently 5 by default, change it in config.lua) the squad will begin moving to attack the nearest biter nest (within 2.5k tiles) or other enemy force's units/buildings.
+When the squad is large enough (currently 10 by default, change it in config.lua or use the droid settings module) the squad will begin moving to attack the nearest biter nest (within 5k tiles, adjustable as well) or other enemy force's units/buildings - this includes biters and other players and their droids.
 
 ### Please visit the [How it Works](https://github.com/kyranf/robotarmyfactorio/wiki/How-it-Works-(Tutorial)) page for an overview of what you can do with the mod and how it works. 
 
