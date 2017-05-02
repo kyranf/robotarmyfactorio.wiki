@@ -1,6 +1,6 @@
 ## How to Make Droids  
 ### Research Required  
-The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The Battle droid, Rocket droid, and Firebot need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter and settings modules unlock with "electronics" tech, Military 1 unlockes the clockwork riflebot and patrol pole. 
+The clockwork riflebot needs Military 1 researched before the recipe will become available for production at an assembler. The Battle droid, Rocket droid, and Firebot need Military 2 researched, plus the required research for their weapons and armour (all vanilla). The final terminator unit is unlocked with Military 3, but you need to be able to make modular armour and laser turrets before you can build a terminator. The droid counter and settings modules unlock with "electronics" tech, Military 1 unlocks the patrol pole as well. 
 
 For the new flying robot units, you need "Combat Robotics" research. This unlocks the Defender, Distractor, and Destroyer type robot combat units. You build and deploy these in the same way as the droids.
 
