@@ -27,10 +27,10 @@ A combinator that outputs how many droids are alive, See [Droid-Activity-Module]
 
 
 ## Artifact gathering
-# Obsolete as of Factorio 0.15 and Robot Army 0.3.0!
+### Artifacts are now obsolete as of Factorio 0.15 and Robot Army 0.3.0!
 You can have your squads automatically gather nearby alien artifacts by placing down an [Army Loot Chest](https://github.com/kyranf/robotarmyfactorio/wiki/Artifact-Gathering). You can only have one of these loot chests per faction/force/"team", and trying to place more down will fail and print a message. When your force has a loot chest active, squads will pick up artifacts within a certain radius (15 tiles) from the squad's position, and the artifacts will appear immediately in your loot chest.  
 
-## Rally Point
+## Rally Point - disabled in 0.3.2 due to buggy behaviours
 To help clean up your battlefield or find random lost squads, you can build and place a rally point to trigger all squads on your force (EXCEPT guard squads!) to move-to the position of the rally point. Read more about the rally point [here](https://github.com/kyranf/robotarmyfactorio/wiki/Rally-Point) 
 
 ## Patrolling
@@ -46,6 +46,8 @@ For the new flying robot units, you need "Combat Robotics" research. This unlock
 
 
 ## Hints & Tips
+* You can now (as of Factorio 0.15+) use the map view and zoom in until you can see your squad, and use the squad selection tool to select and command them to move just like in an RTS game!
+
 * Do NOT deploy droids in the middle of spaghetti - they are allergic to pasta, and will not have a good time. Please deploy droids in a mostly-clear area, and make sure they have a reasonably large size hole in whatever walls are nearby so they can properly path-find their way out. They WILL get trapped in spaghetti-madness, and it's best to just make "barracks" out on the perimeter walls of your factory where you deploy the droids (for hunting) or set up guard stations (for active defence)  
 
 * Your construction bots can and will repair (using repair packs) any nearby Droid soldiers that are damaged. This includes player's personal roboport and construction bots and supply of repair packs.
