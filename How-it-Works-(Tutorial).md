@@ -20,7 +20,10 @@ You can configure how many droids need to be in the group before they go off to 
 
 If the squad size is below the size to trigger the hunting behaviour, the squad will wander around in a small area and defend it from biters. At any time you can spawn more droids by hand into the midst of the existing droid squad (you can see the squad circles using F5 and having turned on "unit group info" in the F4 menu), and the newly spawned ones will join that squad and trigger the hunting behaviour if there's enough there. This means you can purposefully deploy under-sized squads by hand as groups of defenders, and let the automated Droid Assemblers deploy your "attacking" units elsewhere for the hunting. 
 
-
+## Squad Selection and Control  
+In Factorio 15+ and Robot Army 0.3.0+ you can now use the Squad Selection Tool to select a squad (only one at a time for now) and give them a direct "attack-move" style command at a location you click on. Use left click somewhere close to the middle of the squad to select it - all members will get a green selection glow. Then use shift-left-click to issue the attack-move order. To De-select the squad, left click away from the squad. The green glow will stay there as long as the squad is selected.
+### Issue orders from map-view 
+You can now use the map (M) to watch your droids fight the biters. Use the scroll wheel to zoom in the map until you can see the droids in a kind of 'old movie' TV view, with no sound. From this, you can use your selection tool to select and order squads without ever being near the battle!
 
 ## Droid Activity Module
 A combinator that outputs how many droids are alive, See [Droid-Activity-Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module). Use the Droid Activity Module to automatically limit how many droids you have deployed. I use the signal it generates to do a simple "population limit" on all my droid assemblers, with an inserter connected by green or red wire to the Droid Activity Module and a simple logic condition like "count < 200". The inserter will insert droids into the Droid Assembler until the number of active droids reaches 200, and then it will stop inserting. Any time a droid dies, and the number goes below 200, it will insert more.
