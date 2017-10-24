@@ -1,4 +1,10 @@
-#Known Issues for 0.2.3
+#Known issues for 0.3.3
+ - none yet
+
+#Old known issues for 0.3.2
+- There is a crash/error caused by a bad input to the factorio util function for getting distance. This happens rarely. 
+
+#Old known Issues for 0.2.3
 -Retreat size is broken - global settings module will not overwrite it correctly, code still uses whatever value is set in config.lua file. 
 
 -flying bots are affected by transport belts and will not path over walls :(
