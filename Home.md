@@ -8,7 +8,7 @@ When the squad is large enough (currently 10 by default, change it in config.lua
 
 ### Please visit the [How it Works](https://github.com/kyranf/robotarmyfactorio/wiki/How-it-Works-(Tutorial)) page for an overview of what you can do with the mod and how it works. 
 
-Mod Spotlight and introduction by Xterminator
+**Mod Spotlight and introduction by Xterminator**
 [Youtube: Factorio Mod Spotlight - Robot Army (Automated Combat!)](https://youtu.be/21wTN5Bui3c) 
 
 Basic overview of gameplay (old, from 0.1.3):    
