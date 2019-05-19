@@ -38,7 +38,7 @@ To help clean up your battlefield or find random lost squads, you can build and 
 
 ## Patrolling
 To see info about the new patrol system see here: [patrol poles](https://github.com/kyranf/robotarmyfactorio/wiki/Patrolling)  
-Basically you can set up chains of a special power pole type object using green wires to join them, and guard station squads can be made to patrol along the length of the patrol route. Keep in mind this is WIP, and there might be pathfinding issues and traffic jams in some cases. Try to spread out the patrol route and have a fairly long gap between posts.
+Basically you can set up chains of a special power pole type object using green wires to join them, and guard station squads can be made to patrol along the length of the patrol route. Keep in mind this is a "Work in Progress" feature, and there might be pathfinding issues and traffic jams in some cases. Try to spread out the patrol route and have a fairly long gap between posts.
 
 
 To see info about the new settings module, see here: [settings module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Settings-Module)  
