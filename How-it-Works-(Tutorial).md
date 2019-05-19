@@ -37,7 +37,7 @@ You can have your squads automatically gather nearby alien artifacts by placing 
 To help clean up your battlefield or find random lost squads, you can build and place a rally point to trigger all squads on your force (EXCEPT guard squads!) to move-to the position of the rally point. Read more about the rally point [here](https://github.com/kyranf/robotarmyfactorio/wiki/Rally-Point) 
 
 ## Patrolling
-To see info about the new patrol system see here: [patrol poles](https://github.com/kyranf/robotarmyfactorio/wiki/Patrolling)  
+To see info about the new patrol system see here: [patrol poles](https://github.com/kyranf/robotarmyfactorio/wiki/Patrolling---Work-in-Progress)  
 Basically you can set up chains of a special power pole type object using green wires to join them, and guard station squads can be made to patrol along the length of the patrol route. Keep in mind this is a "Work in Progress" feature, and there might be pathfinding issues and traffic jams in some cases. Try to spread out the patrol route and have a fairly long gap between posts.
 
 
