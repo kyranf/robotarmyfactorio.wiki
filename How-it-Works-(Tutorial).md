@@ -5,7 +5,7 @@ The clockwork riflebot needs Military 1 researched before the recipe will become
 For the new flying robot units, you need "Combat Robotics" research. This unlocks the Defender, Distractor, and Destroyer type robot combat units. You build and deploy these in the same way as the droids.
 
 ### Assemblers only - not hand-craftable. 
-Droids only be manufactured in an Assembling Machine, of level 2 or higher, due to the 3-4+ ingredients in the recipe. The droid recipes are in the Military tab. 
+Droids only be manufactured in an Assembling Machine. They are deployed in a Droid Assembler. The droid recipes are in the Military tab. 
 
 ## How to deploy
 Droids are deployed by building a Droid Assembling Machine ([Droid Assembler](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Assembling-Machine) ) and inserting the Droid (Undeployed) item into it, for whatever type of droid you wanted to deploy. The mod script will scan each Droid Assembler's output inventory for a "Deployed" version of a droid and will cause the appropriate droid to spawn nearby the Droid Assembler, in the direction that it is facing (see pipe arrows). You can also deploy droids simply by having the items in your hand and clicking to place like any other object/item. This means you can keep a pocket-army with you for tight situations. 
@@ -23,7 +23,7 @@ If the squad size is below the size to trigger the hunting behaviour, the squad 
 ## Squad Selection and Control  
 In Factorio 15+ and Robot Army 0.3.0+ you can now use the Squad Selection Tool to select a squad (only one at a time for now) and give them a direct "attack-move" style command at a location you click on. Use left click somewhere close to the middle of the squad to select it - all members will get a green selection glow. Then use shift-left-click to issue the attack-move order. To De-select the squad, left click away from the squad. The green glow will stay there as long as the squad is selected.
 ### Issue orders from map-view 
-You can now use the map (M) to watch your droids fight the biters. Use the scroll wheel to zoom in the map until you can see the droids in a kind of 'old movie' TV view, with no sound. From this, you can use your selection tool to select and order squads without ever being near the battle!
+You can now use the map (M) to watch your droids fight the biters. Use the scroll wheel to zoom in the map until you can see the droids in a 'camera' style view of the game world, with no sound. From this, you can use your selection tool to select and order squads without ever being near the battle!
 
 ## Droid Activity Module
 A combinator that outputs how many droids are alive, See [Droid-Activity-Module](https://github.com/kyranf/robotarmyfactorio/wiki/Droid-Activity-Module). Use the Droid Activity Module to automatically limit how many droids you have deployed. I use the signal it generates to do a simple "population limit" on all my droid assemblers, with an inserter connected by green or red wire to the Droid Activity Module and a simple logic condition like "count < 200". The inserter will insert droids into the Droid Assembler until the number of active droids reaches 200, and then it will stop inserting. Any time a droid dies, and the number goes below 200, it will insert more.
